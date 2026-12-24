@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#142B4A">
+
+    <title>Offline - Smart Campus Parking</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+            background: #F4F6FA;
+            color: #263445;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        .offline-card {
+            width: 100%;
+            max-width: 440px;
+            padding: 40px 28px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 8px 30px rgba(20, 43, 74, .08);
+        }
+
+        .icon {
+            width: 76px;
+            height: 76px;
+            display: grid;
+            place-items: center;
+            margin: 0 auto 22px;
+            border-radius: 22px;
+            background: #142B4A;
+            color: white;
+            font-size: 38px;
+            font-weight: bold;
+        }
+
+        h1 {
+            color: #142B4A;
+            font-size: 24px;
+        }
+
+        p {
+            color: #64748b;
+            line-height: 1.7;
+        }
+
+        button {
+            margin-top: 18px;
+            padding: 13px 24px;
+            border: 0;
+            border-radius: 9px;
+            background: #142B4A;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="offline-card">
+
+        <div class="icon">P</div>
+
+        <h1>You're Currently Offline</h1>
+
+        <p>
+            Smart Campus Parking cannot connect to the server.
+            Please check your internet or network connection
+            and try again.
+        </p>
+
+        <button onclick="window.location.reload()">
+            Try Again
+        </button>
+
+    </main>
+
+</body>
+</html>
